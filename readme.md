@@ -10,7 +10,7 @@ Passes all CPU test from https://github.com/retrio/gb-test-roms
 
 - does not support sound
 - does not support memory bank controllers (MBCs)
-- PPU is not complete, only renders background and 8*8 tiler, does not support X,Y flips, priority, etc.
+- PPU is not complete, only renders background and 8*8 tiles, does not support X,Y flips, priority, etc.
 
 
 ```
