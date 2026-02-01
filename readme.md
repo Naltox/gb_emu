@@ -3,7 +3,9 @@ Simple GameBoy
 Simple GameBoy emulator i wrote for educational purposes and fun.
 Its not complete and its not a good emulator, but it runs Tetris and its enough for me.
 Its written in C and uses SDL2 for graphics.
+
 Passes all CPU tests from https://github.com/adtennant/GameboyCPUTests
+
 Passes all CPU test from https://github.com/retrio/gb-test-roms
 
 - does not support sound
@@ -11,6 +13,7 @@ Passes all CPU test from https://github.com/retrio/gb-test-roms
 - PPU is not complete, only renders background and 8*8 tiler, does not support X,Y flips, priority, etc.
 
 
+```
 Usage:
 ./gb -b bootrom.bin -f tetris.gb
 
@@ -23,3 +26,4 @@ Arguments:
 ROM_FILE         Path to a .gb ROM. Optional.
 
 At least one of ROM_FILE or -b BOOTROM is required.
+```
