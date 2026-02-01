@@ -1,0 +1,6 @@
+data/
+compile_commands.json
+.cache
+.vscode 
+
+.DS_Store
